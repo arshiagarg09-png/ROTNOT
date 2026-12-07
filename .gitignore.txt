@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+data/TR-6/
+cache/
+logs/results.csv
+device/models/empty_box.jpg
+device/models/mq4_calibration.json
+app/build/
+app/.dart_tool/
+app/.idea/
+.DS_Store
